@@ -642,11 +642,7 @@
     },
     "thepremierstore.com": {
       "name": "Premier",
-      "products": {
-        "7966347460673": {
-          "44148563836993": true
-        }
-      },
+      "products": {},
       "seeded": true
     },
     "upriseskateshop.com": {
