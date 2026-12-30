@@ -635,7 +635,11 @@
     },
     "shop.ccs.com": {
       "name": "CCS",
-      "products": {},
+      "products": {
+        "8447517950135": {
+          "46829823426743": true
+        }
+      },
       "seeded": true
     },
     "thepremierstore.com": {
